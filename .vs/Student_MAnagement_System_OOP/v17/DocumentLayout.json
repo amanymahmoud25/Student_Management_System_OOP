@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|c:\\users\\thegenius\\source\\repos\\student_management_system_oop\\student_management_system_oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|solutionrelative:student_management_system_oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\student_management_system_oop\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|solutionrelative:student_management_system_oop\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\student_management_system_oop\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|solutionrelative:student_management_system_oop\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\student_management_system_oop\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|solutionrelative:student_management_system_oop\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\student_management_system_oop\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC1338A-5728-476A-B908-64D2B41653D3}|Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP.csproj|solutionrelative:student_management_system_oop\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Person.cs",
+              "RelativeDocumentMoniker": "Student_MAnagement_System_OOP\\Person.cs",
+              "ToolTip": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Person.cs",
+              "RelativeToolTip": "Student_MAnagement_System_OOP\\Person.cs",
+              "ViewState": "AgIAAAcAAACAmZmZmRkmwBoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:07:19.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Student.cs",
+              "RelativeDocumentMoniker": "Student_MAnagement_System_OOP\\Student.cs",
+              "ToolTip": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Student.cs",
+              "RelativeToolTip": "Student_MAnagement_System_OOP\\Student.cs",
+              "ViewState": "AgIAAB0AAAAAopmZmVkvwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:10:33.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Teacher.cs",
+              "RelativeDocumentMoniker": "Student_MAnagement_System_OOP\\Teacher.cs",
+              "ToolTip": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Teacher.cs",
+              "RelativeToolTip": "Student_MAnagement_System_OOP\\Teacher.cs",
+              "ViewState": "AgIAAA4AAAAAmZmZmRktwBoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:25:20.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Course.cs",
+              "RelativeDocumentMoniker": "Student_MAnagement_System_OOP\\Course.cs",
+              "ToolTip": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Course.cs",
+              "RelativeToolTip": "Student_MAnagement_System_OOP\\Course.cs",
+              "ViewState": "AgIAAA4AAAAAzMzMzAwrwBgAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:21:35.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Program.cs",
+              "RelativeDocumentMoniker": "Student_MAnagement_System_OOP\\Program.cs",
+              "ToolTip": "C:\\Users\\TheGenius\\source\\repos\\Student_MAnagement_System_OOP\\Student_MAnagement_System_OOP\\Program.cs",
+              "RelativeToolTip": "Student_MAnagement_System_OOP\\Program.cs",
+              "ViewState": "AgIAAHUAAAAAZmZmZiYgwIgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:06:37.859Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

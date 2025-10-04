@@ -1,0 +1,8 @@
+C:\Users\TheGenius\source\repos\Student_MAnagement_System_OOP\Student_MAnagement_System_OOP\bin\Debug\Student_MAnagement_System_OOP.exe.config
+C:\Users\TheGenius\source\repos\Student_MAnagement_System_OOP\Student_MAnagement_System_OOP\bin\Debug\Student_MAnagement_System_OOP.exe
+C:\Users\TheGenius\source\repos\Student_MAnagement_System_OOP\Student_MAnagement_System_OOP\bin\Debug\Student_MAnagement_System_OOP.pdb
+C:\Users\TheGenius\source\repos\Student_MAnagement_System_OOP\Student_MAnagement_System_OOP\obj\Debug\Student_MAnagement_System_OOP.csproj.AssemblyReference.cache
+C:\Users\TheGenius\source\repos\Student_MAnagement_System_OOP\Student_MAnagement_System_OOP\obj\Debug\Student_MAnagement_System_OOP.csproj.CoreCompileInputs.cache
+C:\Users\TheGenius\source\repos\Student_MAnagement_System_OOP\Student_MAnagement_System_OOP\obj\Debug\Student_MAnagement_System_OOP.exe
+C:\Users\TheGenius\source\repos\Student_MAnagement_System_OOP\Student_MAnagement_System_OOP\obj\Debug\Student_MAnagement_System_OOP.pdb
+C:\Users\TheGenius\source\repos\Student_MAnagement_System_OOP\Student_MAnagement_System_OOP\obj\Debug\Student_MAnagement_System_OOP.exe.config
